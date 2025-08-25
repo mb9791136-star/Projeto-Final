@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Café do Centro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../static/css/style.css">
+
+</head>
+<body>
+
+  <header>
+    <h1>Café do Centro</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="banner">Bem-vindo ao Café do Centro ☕</div>
+
+  <section id="sobre" class="section">
+    <h2>Introdução</h2>
+    <p>
+      Uma pequena empresa familiar que lidera o mercado de grãos de café. nosso café é feito apenas com os melhores grãos,pois acreditamos que nossos clientes merecem apenas o melhor café que podemos produzir. Mais que uma cafeteria, ela foi pensada como um ponto de encontro para apaixonados por café e momentos especiais. Desde sua inauguração, tornou-se refúgio para quem busca uma pausa no dia, seja para apreciar um espresso encorpado, um latte cremoso ou descobrir sabores raros vindos dos quatro cantos do mundo.
+
+    </p>
+  </section>
+
+  <section id="menu" class="section">
+    <h2>Menu</h2>
+    <ul>
+      <li>Café Kona — R$150,00</li>
+      <li>Blue Mountain — R$100,00</li>
+      <li>Mocha — R$12,00</li>
+      <li>Bolo de cenoura — R$8,00</li>
+      <li>Cookies — R$5,00</li>
+    </ul>
+  </section>
+
+  <section id="contato" class="section">
+    <h2>Contato</h2>
+    <p>E-mail: contato@cafedocentro.com</p>
+    <p>Telefone: (11) 99999-9999</p>
+    <p>Endereço: Rua das Flores, 123 – São Paulo, SP</p>
+
+    <a href="{{ url_for('tipo') }}">Tipos de café</a>
+  </section>
+
+  <footer>
+    © 2024 Café do Centro — Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
